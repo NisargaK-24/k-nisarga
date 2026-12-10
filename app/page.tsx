@@ -59,7 +59,7 @@ export default function Home() {
   return <main>
     <PetalField />
     <header className="site-header">
-      <a href="#home" className="brand" onClick={closeMenu}>N<span>.</span><small> KISARGA</small></a>
+      <a href="#home" className="brand" onClick={closeMenu}>N<span>.</span><small> NISARGA</small></a>
       <nav className={menuOpen?"nav-links open":"nav-links"} aria-label="Main navigation">{nav.map(item=><a key={item} className={active===item?"active":""} href={`#${item.toLowerCase()}`} onClick={closeMenu}>{item}</a>)}</nav>
       <div className="header-actions"><ThemeToggle/><button className="menu-toggle" aria-label={menuOpen?"Close menu":"Open menu"} onClick={()=>setMenuOpen(!menuOpen)}>{menuOpen?<X/>:<Menu/>}</button></div>
     </header>
@@ -71,7 +71,7 @@ export default function Home() {
         <motion.p className="hero-role" initial={{opacity:0}} animate={{opacity:1}} transition={{delay:.35}}>MCA Student <i/> Aspiring Software Developer <i/> Tech Enthusiast</motion.p>
         <motion.p className="hero-intro" initial={{opacity:0,y:14}} animate={{opacity:1,y:0}} transition={{delay:.45}}>Turning ideas into meaningful digital experiences through code, creativity, and curiosity.</motion.p>
         <motion.div className="hero-buttons" initial={{opacity:0,y:14}} animate={{opacity:1,y:0}} transition={{delay:.55}}><a className="button button-primary" href="#projects">Explore My Work <ArrowUpRight size={16}/></a><a className="button button-ghost" href="/resume.txt" download>Download Resume <ArrowDown size={15}/></a></motion.div>
-        <div className="social-row"><a href={socials.github} target="_blank" rel="noreferrer" aria-label="GitHub"><Github/></a>{socials.linkedin&&<a href={socials.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn"><Linkedin/></a>}{socials.instagram&&<a href={socials.instagram} target="_blank" rel="noreferrer" aria-label="Instagram"><Instagram/></a>}<span className="social-note">Curious mind. Thoughtful code.</span></div>
+        <div className="profile-placeholder" aria-label="Profile photo placeholder"><span>KN</span><small>PROFILE PHOTO</small></div><div className="social-row"><a href={socials.github} target="_blank" rel="noreferrer" aria-label="GitHub"><Github/></a>{socials.linkedin&&<a href={socials.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn"><Linkedin/></a>}{socials.instagram&&<a href={socials.instagram} target="_blank" rel="noreferrer" aria-label="Instagram"><Instagram/></a>}<span className="social-note">Curious mind. Thoughtful code.</span></div>
       </div>
       <motion.div className="hero-visual" initial={{opacity:0,scale:.94}} animate={{opacity:1,scale:1}} transition={{delay:.25,duration:1}}><div className="sun-disc"/><div className="tree-wrap"><BlossomTree/></div><div className="hero-stamp"><span>桜</span><small>SAKURA<br/>SEASON</small></div><div className="photo-note">A little wonder in every new beginning.</div></motion.div>
       <a href="#about" className="scroll-cue"><span/> SCROLL TO EXPLORE</a>
