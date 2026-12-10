@@ -67,7 +67,7 @@ export default function Home() {
     <section id="home" className="hero section-shell">
       <div className="hero-copy">
         <motion.p className="eyebrow" initial={{opacity:0,y:16}} animate={{opacity:1,y:0}} transition={{duration:.7}}>PORTFOLIO · 2026 <span>✳</span> BENGALURU, INDIA</motion.p>
-        <motion.h1 initial={{opacity:0,y:24}} animate={{opacity:1,y:0}} transition={{delay:.12,duration:.8}}>Hello, I’m<br/><em>Nisarga</em><span className="flower-mark"> ✿</span></motion.h1>
+        <motion.h1 initial={{opacity:0,y:24}} animate={{opacity:1,y:0}} transition={{delay:.12,duration:.8}}>Hey, I’m<br/><em>K. Nisarga</em><span className="flower-mark"> ✿</span></motion.h1>
         <motion.p className="hero-role" initial={{opacity:0}} animate={{opacity:1}} transition={{delay:.35}}>MCA Student <i/> Aspiring Software Developer <i/> Tech Enthusiast</motion.p>
         <motion.p className="hero-intro" initial={{opacity:0,y:14}} animate={{opacity:1,y:0}} transition={{delay:.45}}>Turning ideas into meaningful digital experiences through code, creativity, and curiosity.</motion.p>
         <motion.div className="hero-buttons" initial={{opacity:0,y:14}} animate={{opacity:1,y:0}} transition={{delay:.55}}><a className="button button-primary" href="#projects">Explore My Work <ArrowUpRight size={16}/></a><a className="button button-ghost" href="/resume.txt" download>Download Resume <ArrowDown size={15}/></a></motion.div>
