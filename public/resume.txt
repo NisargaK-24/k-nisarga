@@ -1,0 +1,48 @@
+K. NISARGA
+MCA STUDENT | ASPIRING SOFTWARE DEVELOPER
+Bengaluru, India
+Email: knisargaa248@gmail.com
+GitHub: https://github.com/NisargaK-24
+
+PROFILE
+MCA student at PES University, Bengaluru, and BCA graduate with an academic foundation in Python, PHP, SQL, software analysis, backend development, and technical project coordination. Interested in building practical technology solutions and continuously learning.
+
+EDUCATION
+Master of Computer Applications (MCA)
+PES University, Bengaluru | November 2025 – Present
+
+Bachelor of Computer Applications (BCA)
+SDM Degree College, Ujire | September 2022 – May 2025
+CGPA: 8.44/10
+
+TECHNICAL SKILLS
+Programming: Python, PHP, SQL
+Development & Analysis: MySQL, Git, Abstract Syntax Trees (AST), NetworkX, Static Code Analysis, Repository Analysis, Dependency and Call Graphs, Backend Logic
+Software & Design: MVC Architecture, UML, Database Integration
+Tools: MS Excel
+
+PROJECTS
+CodeIntel – Intelligent Zombie Code Detection and Predictive Commit Risk Analysis
+Python, Static Code Analysis, AST, NetworkX, Git Analysis
+Developing a Python-based code analysis platform to identify potentially unused code and code-quality issues. Implemented repository scanning and AST-based analysis, dependency and call graphs using NetworkX, heuristic-based zombie-code detection, and code-quality analysis. Developing Git history and diff analysis to assess change impact, with a modular command-line interface for repository summaries and reports.
+
+Women Safety Application with Live Location Tracking
+Software Engineering, UML, MVC Architecture
+Academic project focused on women's safety with emergency alert and live-location tracking workflows. Prepared UML class and sequence diagrams and applied MVC architecture.
+
+Expense Tracker Web Application
+PHP, MySQL, Backend Development
+Developed an academic web application with authentication and expense management. Implemented database operations and SQL queries to manage expense records.
+
+AI-Powered CSR Project Impact Prediction and Allocation Recommendation System
+Machine Learning, K-Means Clustering, Data Processing
+Developed an academic system using K-Means clustering and a scoring mechanism based on CSR sector, funding amount, and implementation method to generate impact classifications and resource-allocation recommendations.
+
+Student Research Project – Book Digitization to E-book
+Collaborated on a team project to convert physical book pages into digital documents. Contributed to scanning, organizing, structuring digital content, and documentation.
+
+LANGUAGES
+Kannada – Native
+Tulu – Native
+English – Professional
+Hindi – Conversational
