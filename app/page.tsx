@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import type { CSSProperties } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { useTheme } from "next-themes";
 import { ArrowDown, ArrowUp, ArrowUpRight, Github, Linkedin, Instagram, Mail, Menu, Moon, Sun, X, Code2, Database, GitBranch, Layers3, Sparkles, GraduationCap, Languages, ExternalLink } from "lucide-react";
@@ -38,7 +39,7 @@ function BlossomTree() {
 function PetalField() {
   const reduce = useReducedMotion();
   if (reduce) return null;
-  return <div className="petal-field" aria-hidden="true">{petals.map((p,i)=><span key={i} className="petal" style={{left:`${p.left}%`, animationDelay:`${p.delay}s`, animationDuration:`${p.duration}s`, width:p.size, height:p.size*1.35, ["--drift" as string]:`${p.drift}px`}} />)}</div>;
+  return <div className="petal-field" aria-hidden="true">{petals.map((p,i)=><span key={i} className="petal" style={{left:`${p.left}%`, animationDelay:`${p.delay}s`, animationDuration:`${p.duration}s`, width:p.size, height:p.size*1.35, "--drift":`${p.drift}px`} as CSSProperties} />)}</div>;
 }
 
 function ThemeToggle() {
